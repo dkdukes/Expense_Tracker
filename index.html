@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <div class="max-w-6xl mx-auto bg-gray-100 py-2 px-3">
+        <div class="max-w-xl mx-auto flex flex-col bg-white mt-20 shadow-lg  ">
+            <h1 class="text-center text-3xl font-bold font-serif">Expense Tracker</h1>
+            <form action="" class="flex flex-col px-2 py-2">
+                <input type="text" name="desc" id="desc" placeholder="Description" class="border py-2 px-2 mb-4 rounded-lg">
+                <input type="number" name="amount" id="amount" placeholder="Amount" class="border py-2 px-2 mb-4 rounded-lg">
+                <select name="category" id="category" class="border py-2 px-2 mb-4 rounded-lg">
+                    <option value="null">Category</option>
+                    <option value="food">Food & Groceries</option>
+                    <option value="subscription">Subscriptions</option>
+                    <option value="eat">Eating Out</option>
+                </select>
+            </form>
+            <button class="px-3 py-2 bg-blue-400 mb-4 mx-2 hover:bg-blue-500 rounded-lg" id="btnSubmit">Submit</button>
+        </div>
+        <div class="max-w-4xl mx-auto bg-white mt-10 py-2 px-3 flex flex-col">
+            <div>
+                <div class="flex gap-2 mb-4 justify-between">
+                    <div class="flex gap-2 ">
+                       <div ><input type="text" name="search" id="search" placeholder="search by:Category,Amount,Description" class="border px-2 py-2 w-100 rounded-lg"></div> 
+                        <div><button class="bg-orange-400 hover:bg-orange-500 py-2 px-6 rounded-lg text-white">Search</button></div>
+                    </div>
+                    <div class="flex gap-2">
+                       <div class="text-xl font-serif"><h1>Filter:</h1></div> 
+                       <div >
+                        <select name="filter" id="filter" class="border px-3 py-2 w-55 rounded-sm">
+                            <option value="all">All Categories</option>
+                            <option value="food">Food & Groceries</option>
+                            <option value="subscription">Subscriptions</option>
+                            <option value="eat">Eating Out</option>
+                        </select>
+                       </div>
+                        
+                    </div>
+                </div>
+                <div>
+                    <div class="max-w-4xl mx-auto">
+                        <ul class="flex gap-2 justify-between mb-4">
+                            <li class="basis-3/6 text-2xl font-serif">Description</li>
+                            <li class="basis-1/6 text-2xl font-serif">Amount</li>
+                            <li class="basis-2/5 text-2xl font-serif">Category</li>
+                            <li class="basis-1/6 text-2xl font-serif">Action</li>
+                        </ul>
+                    </div>
+                   
+                    <div class="max-w-4xl mx-auto">
+                        <ul id="Items" class="flex flex-col gap-2"></ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <div id="total"></div>
+    <script src="script.js"></script>
+</body>
+
+</html>
